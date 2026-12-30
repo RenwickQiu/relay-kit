@@ -1,0 +1,6 @@
+日志/
+状态快照/
+runtime/
+.venv/
+__pycache__/
+*.pyc

@@ -1,0 +1,11 @@
+{
+  "clientId": "",
+  "displayName": "",
+  "server": "auto",
+  "token": "relay-kit-2026",
+  "mode": "live",
+  "bridge": "cdp",
+  "cdpPort": 9222,
+  "uiPort": 8780,
+  "pollMs": 3000
+}
