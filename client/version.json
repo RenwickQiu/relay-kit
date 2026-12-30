@@ -1,7 +1,7 @@
 {
   "version": "2.3.12",
   "updated": "2026-12-30",
-  "note": "仓库切换为 relay-kit；支持 gh 令牌鉴权（兼容公开/私有）；强制实盘",
+  "note": "",
   "files": [
     "client/client.mjs",
     "client/browser_launcher.mjs",
